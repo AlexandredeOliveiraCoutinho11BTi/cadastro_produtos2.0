@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Produto</title>
+    <link rel="stylesheet" href="editar.css">
+    <script src="editar.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h2>Editar Produto</h2>
+            <a href="../index.html" class="btn-voltar">← Voltar ao Menu</a>
+        </header>
+
+        <form id="edit-form">
+            <div class="form-group">
+                <label for="name">Nome do Produto</label>
+                <input type="text" id="name" placeholder="Ex: Teclado Mecânico" required>
+            </div>
+
+            <div class="form-group">
+                <label for="price">Preço (R$)</label>
+                <input type="number" id="price" step="0.01" placeholder="0.00" required>
+            </div>
+
+            <div class="form-group">
+                <label for="category">Categoria</label>
+                <input type="text" id="category" placeholder="Ex: Eletrônicos" required>
+            </div>
+
+            <div class="form-group">
+                <label for="description">Descrição</label>
+                <textarea id="description" placeholder="Detalhes do produto..."></textarea>
+            </div>
+            
+            <button type="submit" class="btn-salvar">Salvar Alterações</button>
+        </form>
+    </div>
+</body>
+</html>
